@@ -25,9 +25,9 @@ I build practical security-focused software using Python, machine learning and m
 
 ### 🛡️ [VulnGuard — Web Vulnerability Scanner](https://github.com/zuber0708/web-vulnerability-scanner)
 
-A defensive scanner that checks websites for HTTPS/TLS issues, missing security headers, insecure cookies, CORS misconfigurations, mixed content and other common weaknesses. It generates a security score, severity-based findings, remediation guidance and downloadable HTML/JSON reports.
+A defensive scanner that checks websites for HTTPS/TLS issues, missing security headers, insecure cookies, CORS misconfigurations, mixed content, SPF/DMARC email-security weaknesses and missing `security.txt` configuration. It includes SSRF-aware target validation, a security score, severity-based findings, remediation guidance, scan history, downloadable HTML/JSON reports and automated tests through GitHub Actions.
 
-**Tech:** Python · FastAPI · Requests · SQLite · HTML/CSS/JavaScript · Docker
+**Tech:** Python · FastAPI · Requests · dnspython · SQLite · HTML/CSS/JavaScript · Docker · GitHub Actions
 
 ### ☁️ [AI Cyber Defense System](https://github.com/zuber0708/ai-cyber-defense-system)
 
