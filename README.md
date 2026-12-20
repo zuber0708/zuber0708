@@ -23,6 +23,11 @@ I build practical security-focused software using Python, machine learning and m
 
 ## Featured Projects
 
+### 🪤 [CanaryGrid — AI Deception Honeypot](https://github.com/zuber0708/canarygrid-ai-honeypot)
+A rare deception-based security system that traps attackers with a fake admin login, `.env` file, database backup, internal API and planted canary tokens. A Random Forest model analyses request and session behaviour to classify attacker intent, calculate risk and map activity to MITRE ATT&CK. Includes a SOC-style dashboard, safe attack simulations, incident reports, Docker support and automated tests.
+
+**Tech:** Python · FastAPI · scikit-learn · SQLite · Docker · MITRE ATT&CK
+
 ### 🛡️ [VulnGuard — Web Vulnerability Scanner](https://github.com/zuber0708/web-vulnerability-scanner)
 
 A defensive scanner that checks websites for HTTPS/TLS issues, missing security headers, insecure cookies, CORS misconfigurations, mixed content, SPF/DMARC email-security weaknesses and missing `security.txt` configuration. It includes SSRF-aware target validation, a security score, severity-based findings, remediation guidance, scan history, downloadable HTML/JSON reports and automated tests through GitHub Actions.
