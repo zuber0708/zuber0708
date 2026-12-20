@@ -14,7 +14,7 @@ I build practical security-focused software using Python, machine learning and m
 
 ## About Me
 
-- 🎓 Final-year Computer Science and Engineering student; I have completed my 7th semester and am entering my 8th semester
+- 🎓 Final-year Computer Science and Engineering student at HKBK College of Engineering, Bengaluru; I have completed my 7th semester and am entering my 8th semester
 - 🔐 Interested in cybersecurity, secure software development and threat detection
 - 🤖 Building projects that combine machine learning with real-world security problems
 - 🐍 Primarily work with Python, FastAPI, REST APIs, SQLite and Docker
@@ -58,6 +58,7 @@ I am looking for an **8th-semester internship** where I can contribute to cybers
 ## Connect With Me
 
 - GitHub: [@zuber0708](https://github.com/zuber0708)
+- LinkedIn: [Mohammad Zuber S M](https://www.linkedin.com/in/mohammadzuber-s-m-0b03a633b/)
 
 ---
 
