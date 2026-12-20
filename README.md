@@ -14,7 +14,7 @@ I build practical security-focused software using Python, machine learning and m
 
 ## About Me
 
-- 🎓 Final-year Computer Science and Engineering student, currently completing my 7th semester
+- 🎓 Final-year Computer Science and Engineering student; I have completed my 7th semester and am entering my 8th semester
 - 🔐 Interested in cybersecurity, secure software development and threat detection
 - 🤖 Building projects that combine machine learning with real-world security problems
 - 🐍 Primarily work with Python, FastAPI, REST APIs, SQLite and Docker
