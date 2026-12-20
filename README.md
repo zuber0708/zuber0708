@@ -63,7 +63,7 @@ I am looking for an **8th-semester internship** where I can contribute to cybers
 ## Connect With Me
 
 - GitHub: [@zuber0708](https://github.com/zuber0708)
-- LinkedIn: [Mohammad Zuber S M](https://www.linkedin.com/in/mohammadzuber-sm/)
+- LinkedIn: [Mohammad Zuber S M](https://www.linkedin.com/in/zuber0708/)
 
 ---
 
